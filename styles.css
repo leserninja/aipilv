@@ -357,12 +357,13 @@ dd { margin: 0; color: white; font-weight: 750; }
 
 .terminal-footer { padding: 42px 0; background: #202722; color: white; }
 .footer-grid { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; }
-.footer-brand { display: inline-flex; align-items: center; gap: 12px; color: white; font-weight: 950; letter-spacing: .08em; margin-bottom: 12px; }
+.footer-brand-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
+.footer-brand { display: inline-flex; align-items: center; gap: 12px; color: white; font-weight: 950; letter-spacing: .08em; }
 .footer-brand img { width: 44px; height: 44px; object-fit: contain; background: white; padding: 4px; border-radius: 16px; }
 .terminal-footer p { color: rgba(255,255,255,.7); max-width: 620px; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
 .footer-links a { padding: 10px 13px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); color: rgba(255,255,255,.82); font-weight: 800; }
-.footer-social { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; justify-content: flex-end; }
+.footer-social { display: flex; flex-wrap: wrap; gap: 12px; }
 .footer-social a { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.08); color: rgba(255,255,255,.92); font-size: 18px; transition: transform .2s ease, background .2s ease, color .2s ease, border-color .2s ease; }
 .footer-social a:hover { transform: translateY(-2px); background: rgba(255,255,255,.16); color: white; border-color: rgba(255,255,255,.28); }
 
