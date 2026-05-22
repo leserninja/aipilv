@@ -390,6 +390,7 @@ dd { margin: 0; color: white; font-weight: 750; }
 .footer-social { display: flex; flex-wrap: wrap; gap: 12px; }
 .footer-social a { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.08); color: rgba(255,255,255,.92); font-size: 18px; transition: transform .2s ease, background .2s ease, color .2s ease, border-color .2s ease; }
 .footer-social a:hover { transform: translateY(-2px); background: rgba(255,255,255,.16); color: white; border-color: rgba(255,255,255,.28); }
+.footer-social img { width: 20px; height: 20px; object-fit: contain; display: block; border-radius: 4px; }
 
 [data-animate] { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
 [data-animate].is-visible { opacity: 1; transform: translateY(0); }
