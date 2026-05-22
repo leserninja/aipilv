@@ -3,26 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AIPILV, associazione interculturale per inclusione sociale, inserimento lavorativo, dialogo interculturale e partecipazione a Bologna.">
-  <title>AIPILV | Torneo Chan Siakabou</title>
+  <meta name="description" content="AIPILV, associazione interculturale per inclusione sociale, inserimento lavorativo, dialogo interculturale e partecipazione a Bologna." data-i18n-attr="content:meta.tournament.desc">
+  <title data-i18n="meta.tournament.title">AIPILV | Torneo Chan Siakabou</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="it" href="torneo.html?lang=it">
+  <link rel="alternate" hreflang="pl" href="torneo.html?lang=pl">
+  <link rel="alternate" hreflang="en" href="torneo.html?lang=en">
+  <link rel="alternate" hreflang="fr" href="torneo.html?lang=fr">
+  <link rel="alternate" hreflang="x-default" href="torneo.html">
 </head>
 <body>
 <header class="main-header" data-animate>
   <div class="wrap header-inner">
-    <a class="brand" href="index.html" aria-label="Vai alla home AIPILV">
-      <img src="assets/logo-aipilv.png" alt="Logo AIPILV">
+    <a class="brand" href="index.html" aria-label="Vai alla home AIPILV" data-i18n-attr="aria-label:brand.home">
+      <img src="assets/logo-aipilv.png" alt="Logo AIPILV" data-i18n-attr="alt:brand.logoAlt">
       <span>AIPILV</span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav id="site-nav" class="site-nav" aria-label="Navigazione principale">
-      <a href="index.html" class="">Chi siamo</a>
-<a href="valori-proyectos.html" class="">Valori e progetti</a>
-<a href="historia.html" class="">Storia</a>
-<!--<a href="torneo.html" class="current">Torneo</a>-->
-<a href="galeria.html" class="">Galleria</a>
-<a href="contacto.html" class="">Contatti</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Navigazione principale" data-i18n-attr="aria-label:nav.aria">
+      <a href="index.html" class="" data-i18n="nav.home">Chi siamo</a>
+<a href="valori-proyectos.html" class="" data-i18n="nav.values">Valori e progetti</a>
+<a href="historia.html" class="" data-i18n="nav.history">Storia</a>
+<!--<a href="torneo.html" class="current" data-i18n="nav.tournament">Torneo</a>-->
+<a href="galeria.html" class="" data-i18n="nav.gallery">Galleria</a>
+<a href="contacto.html" class="" data-i18n="nav.contact">Contatti</a>
     </nav>
+    <div class="lang-switch" aria-label="Selettore lingua" data-i18n-attr="aria-label:lang.switcher">
+      <button class="lang-option" type="button" data-lang="it" aria-label="Italiano" data-i18n-attr="aria-label:lang.it">IT</button>
+      <button class="lang-option" type="button" data-lang="pl" aria-label="Polski" data-i18n-attr="aria-label:lang.pl">PL</button>
+      <button class="lang-option" type="button" data-lang="en" aria-label="English" data-i18n-attr="aria-label:lang.en">EN</button>
+      <button class="lang-option" type="button" data-lang="fr" aria-label="Francais" data-i18n-attr="aria-label:lang.fr">FR</button>
+    </div>
   </div>
 </header>
 
@@ -31,18 +42,18 @@
 <section class="tournament-hero">
   <div class="wrap tournament-layout">
     <div class="score-title" data-animate>
-      <span class="eyebrow">Torneo di calcio</span>
-      <h1>Torneo Chan Siakabou</h1>
-      <p>Un torneo interculturale di calcio pensato per favorire incontro, partecipazione, socializzazione e dialogo tra persone di culture diverse nel territorio di Bologna.</p>
+      <span class="eyebrow" data-i18n="tournament.hero.eyebrow">Torneo di calcio</span>
+      <h1 data-i18n="tournament.hero.title">Torneo Chan Siakabou</h1>
+      <p data-i18n="tournament.hero.body">Un torneo interculturale di calcio pensato per favorire incontro, partecipazione, socializzazione e dialogo tra persone di culture diverse nel territorio di Bologna.</p>
       <div class="hero-actions">
-        <a class="neo-button primary" href="#informazioni">Informazioni torneo</a>
-        <a class="neo-button ghost" href="#mappa">Vedi ubicazione</a>
+        <a class="neo-button primary" href="#informazioni" data-i18n="tournament.hero.cta.info">Informazioni torneo</a>
+        <a class="neo-button ghost" href="#mappa" data-i18n="tournament.hero.cta.map">Vedi ubicazione</a>
       </div>
     </div>
     <div class="photo-stack" data-animate>
-      <img src="assets/fotos/foto-01.jpg" alt="Squadra partecipante al torneo">
-      <img src="assets/fotos/foto-02.jpg" alt="Squadra in campo durante il torneo">
-      <img src="assets/fotos/foto-06.jpg" alt="Giocatori del torneo Chan Siakabou">
+      <img src="assets/fotos/foto-01.jpg" alt="Squadra partecipante al torneo" data-i18n-attr="alt:tournament.hero.photo1">
+      <img src="assets/fotos/foto-02.jpg" alt="Squadra in campo durante il torneo" data-i18n-attr="alt:tournament.hero.photo2">
+      <img src="assets/fotos/foto-06.jpg" alt="Giocatori del torneo Chan Siakabou" data-i18n-attr="alt:tournament.hero.photo3">
     </div>
   </div>
 </section>
@@ -50,20 +61,20 @@
 <section class="scoreboard" id="informazioni">
   <div class="wrap score-grid">
     <article data-animate>
-      <span>Cos’è</span>
-      <strong>Torneo interculturale di calcio</strong>
+      <span data-i18n="tournament.scoreboard.what.label">Cos’è</span>
+      <strong data-i18n="tournament.scoreboard.what.value">Torneo interculturale di calcio</strong>
     </article>
     <article data-animate>
-      <span>Dove</span>
-      <strong>Quartiere Savena, Bologna</strong>
+      <span data-i18n="tournament.scoreboard.where.label">Dove</span>
+      <strong data-i18n="tournament.scoreboard.where.value">Quartiere Savena, Bologna</strong>
     </article>
     <article data-animate>
-      <span>Organizza</span>
-      <strong>AIPILV più co-organizzatori da completare</strong>
+      <span data-i18n="tournament.scoreboard.organizer.label">Organizza</span>
+      <strong data-i18n="tournament.scoreboard.organizer.value">AIPILV più co-organizzatori da completare</strong>
     </article>
     <article data-animate>
-      <span>Iscrizioni</span>
-      <strong>Da confermare</strong>
+      <span data-i18n="tournament.scoreboard.signup.label">Iscrizioni</span>
+      <strong data-i18n="tournament.scoreboard.signup.value">Da confermare</strong>
     </article>
   </div>
 </section>
@@ -71,14 +82,14 @@
 <section class="sport-section">
   <div class="wrap">
     <div class="section-intro narrow" data-animate>
-      <span class="eyebrow dark">Sport e intercultura</span>
-      <h2>Un torneo per creare incontro.</h2>
-      <p>Il Torneo Chan Siakabou utilizza il calcio come strumento di socializzazione, dialogo interculturale e coesione sociale.</p>
+      <span class="eyebrow dark" data-i18n="tournament.sport.eyebrow">Sport e intercultura</span>
+      <h2 data-i18n="tournament.sport.title">Un torneo per creare incontro.</h2>
+      <p data-i18n="tournament.sport.body">Il Torneo Chan Siakabou utilizza il calcio come strumento di socializzazione, dialogo interculturale e coesione sociale.</p>
     </div>
     <div class="sport-cards">
-      <article data-animate><span>01</span><h3>Inclusione</h3><p>Il torneo favorisce la partecipazione di persone di culture diverse, creando uno spazio aperto, sportivo e condiviso.</p></article>
-      <article data-animate><span>02</span><h3>Dialogo</h3><p>Attraverso il calcio si promuove l’incontro tra comunità, giovani, associazioni e realtà del territorio bolognese.</p></article>
-      <article data-animate><span>03</span><h3>Comunità</h3><p>L’iniziativa rafforza la coesione sociale e crea occasioni concrete di relazione e rispetto reciproco.</p></article>
+      <article data-animate><span>01</span><h3 data-i18n="tournament.sport.card1.title">Inclusione</h3><p data-i18n="tournament.sport.card1.body">Il torneo favorisce la partecipazione di persone di culture diverse, creando uno spazio aperto, sportivo e condiviso.</p></article>
+      <article data-animate><span>02</span><h3 data-i18n="tournament.sport.card2.title">Dialogo</h3><p data-i18n="tournament.sport.card2.body">Attraverso il calcio si promuove l’incontro tra comunità, giovani, associazioni e realtà del territorio bolognese.</p></article>
+      <article data-animate><span>03</span><h3 data-i18n="tournament.sport.card3.title">Comunità</h3><p data-i18n="tournament.sport.card3.body">L’iniziativa rafforza la coesione sociale e crea occasioni concrete di relazione e rispetto reciproco.</p></article>
     </div>
   </div>
 </section>
@@ -86,18 +97,18 @@
 <section class="match-info">
   <div class="wrap match-grid">
     <article data-animate>
-      <h2>Cos’è il torneo</h2>
-      <p>Il Torneo Chan Siakabou è un torneo interculturale di calcio. Attraverso lo sport crea occasioni di socializzazione, partecipazione e coesione sociale nel territorio di Bologna.</p>
-      <p>L’obiettivo è favorire l’incontro tra persone di culture diverse, promuovendo inclusione, rispetto reciproco e dialogo interculturale.</p>
+      <h2 data-i18n="tournament.info.about.title">Cos’è il torneo</h2>
+      <p data-i18n="tournament.info.about.body1">Il Torneo Chan Siakabou è un torneo interculturale di calcio. Attraverso lo sport crea occasioni di socializzazione, partecipazione e coesione sociale nel territorio di Bologna.</p>
+      <p data-i18n="tournament.info.about.body2">L’obiettivo è favorire l’incontro tra persone di culture diverse, promuovendo inclusione, rispetto reciproco e dialogo interculturale.</p>
     </article>
     <article data-animate>
-      <h2>Informazioni torneo</h2>
+      <h2 data-i18n="tournament.info.details.title">Informazioni torneo</h2>
       <dl>
-        <div><dt>Dove</dt><dd>Quartiere Savena, Bologna</dd></div>
-        <div><dt>Organizza</dt><dd>AIPILV più co-organizzatori da completare</dd></div>
-        <div><dt>Quando</dt><dd>Periodo e frequenza da completare</dd></div>
-        <div><dt>Risultati</dt><dd>Foto anni passati e numero squadre da completare</dd></div>
-        <div><dt>Iscrizioni online</dt><dd>Da confermare: Sì o No</dd></div>
+        <div><dt data-i18n="tournament.info.details.where.label">Dove</dt><dd data-i18n="tournament.info.details.where.value">Quartiere Savena, Bologna</dd></div>
+        <div><dt data-i18n="tournament.info.details.organizer.label">Organizza</dt><dd data-i18n="tournament.info.details.organizer.value">AIPILV più co-organizzatori da completare</dd></div>
+        <div><dt data-i18n="tournament.info.details.when.label">Quando</dt><dd data-i18n="tournament.info.details.when.value">Periodo e frequenza da completare</dd></div>
+        <div><dt data-i18n="tournament.info.details.results.label">Risultati</dt><dd data-i18n="tournament.info.details.results.value">Foto anni passati e numero squadre da completare</dd></div>
+        <div><dt data-i18n="tournament.info.details.signup.label">Iscrizioni online</dt><dd data-i18n="tournament.info.details.signup.value">Da confermare: Sì o No</dd></div>
       </dl>
     </article>
   </div>
@@ -106,18 +117,18 @@
 <section class="location-section" id="mappa">
   <div class="wrap location-grid">
     <div data-animate>
-      <span class="eyebrow dark">Ubicazione</span>
-      <h2>Dove si svolge</h2>
-      <p>Il torneo è indicato nel Quartiere Savena, Bologna. L’indirizzo esatto può essere completato quando disponibile.</p> <!--no location yet 50/50 not even gonna have -->
+      <span class="eyebrow dark" data-i18n="tournament.location.eyebrow">Ubicazione</span>
+      <h2 data-i18n="tournament.location.title">Dove si svolge</h2>
+      <p data-i18n="tournament.location.body">Il torneo è indicato nel Quartiere Savena, Bologna. L’indirizzo esatto può essere completato quando disponibile.</p> <!--no location yet 50/50 not even gonna have -->
       <div class="location-facts">
-        <div><span>Zona</span><strong>Quartiere Savena, Bologna</strong></div>
-        <div><span>Città</span><strong>Bologna</strong></div>
-        <div><span>Nota</span><strong>Indirizzo esatto da completare</strong></div>
+        <div><span data-i18n="tournament.location.fact1.label">Zona</span><strong data-i18n="tournament.location.fact1.value">Quartiere Savena, Bologna</strong></div>
+        <div><span data-i18n="tournament.location.fact2.label">Città</span><strong data-i18n="tournament.location.fact2.value">Bologna</strong></div>
+        <div><span data-i18n="tournament.location.fact3.label">Nota</span><strong data-i18n="tournament.location.fact3.value">Indirizzo esatto da completare</strong></div>
       </div>
-      <a class="neo-button dark" href="https://www.google.com/maps?q=Quartiere%20Savena%2C%20Bologna%2C%20Italia" target="_blank" rel="noopener noreferrer">Apri su Google Maps</a> 
+      <a class="neo-button dark" href="https://www.google.com/maps?q=Quartiere%20Savena%2C%20Bologna%2C%20Italia" target="_blank" rel="noopener noreferrer" data-i18n="tournament.location.cta">Apri su Google Maps</a> 
     </div>
     <div class="map-frame" data-animate>
-      <iframe src="https://www.google.com/maps?q=Quartiere%20Savena%2C%20Bologna%2C%20Italia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Mappa Quartiere Savena, Bologna"></iframe>
+      <iframe src="https://www.google.com/maps?q=Quartiere%20Savena%2C%20Bologna%2C%20Italia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Mappa Quartiere Savena, Bologna" data-i18n-attr="title:tournament.location.mapTitle"></iframe>
     </div>
   </div>
 </section>
@@ -125,17 +136,17 @@
 <section class="tournament-gallery">
   <div class="wrap">
     <div class="section-intro center" data-animate>
-      <span class="eyebrow dark">Galleria torneo</span>
-      <h2>Foto del torneo</h2>
-      <p>Immagini del Torneo Chan Siakabou e degli incontri sportivi.</p>
+      <span class="eyebrow dark" data-i18n="tournament.gallery.eyebrow">Galleria torneo</span>
+      <h2 data-i18n="tournament.gallery.title">Foto del torneo</h2>
+      <p data-i18n="tournament.gallery.body">Immagini del Torneo Chan Siakabou e degli incontri sportivi.</p>
     </div>
     <div class="mosaic six">
-      <img data-animate src="assets/fotos/foto-01.jpg" alt="Squadre partecipanti">
-      <img data-animate src="assets/fotos/foto-02.jpg" alt="Momenti di gioco">
-      <img data-animate src="assets/fotos/foto-03.jpg" alt="Premiazione">
-      <img data-animate src="assets/fotos/foto-04.jpg" alt="Comunità">
-      <img data-animate src="assets/fotos/foto-05.jpg" alt="Organizzazione">
-      <img data-animate src="assets/fotos/foto-06.jpg" alt="Incontro interculturale">
+      <img data-animate src="assets/fotos/foto-01.jpg" alt="Squadre partecipanti" data-i18n-attr="alt:tournament.gallery.alt1">
+      <img data-animate src="assets/fotos/foto-02.jpg" alt="Momenti di gioco" data-i18n-attr="alt:tournament.gallery.alt2">
+      <img data-animate src="assets/fotos/foto-03.jpg" alt="Premiazione" data-i18n-attr="alt:tournament.gallery.alt3">
+      <img data-animate src="assets/fotos/foto-04.jpg" alt="Comunità" data-i18n-attr="alt:tournament.gallery.alt4">
+      <img data-animate src="assets/fotos/foto-05.jpg" alt="Organizzazione" data-i18n-attr="alt:tournament.gallery.alt5">
+      <img data-animate src="assets/fotos/foto-06.jpg" alt="Incontro interculturale" data-i18n-attr="alt:tournament.gallery.alt6">
     </div>
   </div>
 </section>
@@ -147,22 +158,22 @@
     <div>
       <div class="footer-brand-row">
         <a class="footer-brand" href="index.html">
-          <img src="assets/logo-aipilv.png" alt="Logo AIPILV">
+          <img src="assets/logo-aipilv.png" alt="Logo AIPILV" data-i18n-attr="alt:brand.logoAlt">
           <span>AIPILV</span>
         </a>
         <div class="footer-social">
-          <a href="https://www.gofundme.com/u/935ea39d-9fce-4bf7-8448-55010775b526" target="_blank" rel="noopener noreferrer" aria-label="GoFundMe">🎗</a>
-          <a href="https://x.com/aipilv" target="_blank" rel="noopener noreferrer" aria-label="X (formerly Twitter)">🐦</a>
-          <a href="https://www.linkedin.com/in/aipilv-it-19259338b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">🔗</a>
-          <a href="https://www.facebook.com/share/1Dkbvym3VR/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">📘</a>
+          <a href="https://www.gofundme.com/u/935ea39d-9fce-4bf7-8448-55010775b526" target="_blank" rel="noopener noreferrer" aria-label="GoFundMe" data-i18n-attr="aria-label:footer.social.gofundme">🎗</a>
+          <a href="https://x.com/aipilv" target="_blank" rel="noopener noreferrer" aria-label="X (formerly Twitter)" data-i18n-attr="aria-label:footer.social.x">🐦</a>
+          <a href="https://www.linkedin.com/in/aipilv-it-19259338b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-i18n-attr="aria-label:footer.social.linkedin">🔗</a>
+          <a href="https://www.facebook.com/share/1Dkbvym3VR/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" data-i18n-attr="aria-label:footer.social.facebook">📘</a>
         </div>
       </div>
-      <p>Associazione Interculturale per l’Inserimento Lavorativo di Volontariato. Bologna.</p>
+      <p data-i18n="footer.tagline">Associazione Interculturale per l’Inserimento Lavorativo di Volontariato. Bologna.</p>
     </div>
     <div class="footer-links">
-      <a href="valori-proyectos.html">Valori e progetti</a>
-      <a href="torneo.html">Torneo Chan Siakabou</a>
-      <a href="contacto.html">Contatti</a>
+      <a href="valori-proyectos.html" data-i18n="nav.values">Valori e progetti</a>
+      <a href="torneo.html" data-i18n="nav.tournament">Torneo Chan Siakabou</a>
+      <a href="contacto.html" data-i18n="nav.contact">Contatti</a>
     </div>
   </div>
 </footer>
