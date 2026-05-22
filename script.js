@@ -29,20 +29,16 @@ if ('IntersectionObserver' in window) {
 const gallerySliders = document.querySelectorAll('.gallery-slider');
 
 gallerySliders.forEach((slider) => {
-  const track = slider.querySelector('.slider-track');
   const slides = slider.querySelectorAll('.slider-slide');
   const prevButton = slider.querySelector('.slider-button.prev');
   const nextButton = slider.querySelector('.slider-button.next');
   let currentIndex = 0;
 
-  function getSlideWidth() {
-    if (slides.length === 0) return 0;
-    return slides[0].getBoundingClientRect().width;
-  }
-
   const updateSlider = () => {
-    const slideWidth = getSlideWidth();
-    track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+    slides.forEach((slide, index) => {
+      slide.classList.toggle('active', index === currentIndex);
+    });
+
     if (prevButton) prevButton.disabled = currentIndex === 0;
     if (nextButton) nextButton.disabled = currentIndex === slides.length - 1;
   };
@@ -74,7 +70,6 @@ gallerySliders.forEach((slider) => {
     });
   });
 
-  window.addEventListener('resize', updateSlider);
   updateSlider();
 });
 
